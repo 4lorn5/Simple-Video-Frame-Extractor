@@ -14,7 +14,7 @@ Simple Video Frame Extractor is a simple, standalone .HTML video frame extractor
 
 # Running the Simple Video Frame Extractor
 - HTML: Just save the extractor as an .HTML file and double-click from your local folder; it will open in your default browser.
-- Online: The editor is live at:
+- Online: The editor is live at: https://4lorn5.github.io/Simple-Video-Frame-Extractor/
 
 # Notes
 Frame numbers are counted from frames delivered to the browser during playback; browsers may skip frames, so the count may not always match the video's exact source-frame number.
