@@ -9,6 +9,7 @@ Simple Video Frame Extractor is a simple, standalone .HTML video frame extractor
 - Show/Hide Preview of videos directly on the .HTML (Play, Pause, Volume and Full Screen controls)
 - No separate files, libraries or server required
 - Videos are processed in the browser and aren't uploaded anywhere
+- Light and Dark Mode included
 - Extracted frames retain the original .mp4 filename, appending the frame number at the end, for easy categorization (ie., [videoname]-1, [videoname]-23, etc.)
 - HTML (run a lightweight, portable file without external dependencies; or use directly online)
 
