@@ -1,5 +1,5 @@
 # Simple Video Frame Extractor
-Simple Video Frame Extractor is a simple, standalone .HTML video frame extractor. While there are already a number of similar, more extensive services online, I wanted something that focused on local usage and portability, especially after being stuck through several power outages without Internet access.
+Simple Video Frame Extractor is a simple, standalone .HTML single video frame extractor. While there are already a number of similar, more extensive services online, I wanted something that focused on local usage and portability, especially after being stuck through several power outages without Internet access.
 
 # Features
 
@@ -19,3 +19,6 @@ Simple Video Frame Extractor is a simple, standalone .HTML video frame extractor
 
 # Notes
 Frame numbers are counted from frames delivered to the browser during playback; browsers may skip frames, so the count may not always match the video's exact source-frame number.
+
+# Update (19.12.2026)
+Replaced the Light and Dark Mode icons with .SVGs.
