@@ -21,4 +21,9 @@ Simple Video Frame Extractor is a simple, standalone .HTML single video frame ex
 Frame numbers are counted from frames delivered to the browser during playback; browsers may skip frames, so the count may not always match the video's exact source-frame number.
 
 # Update (19.12.2026)
-Replaced the Light and Dark Mode icons with .SVGs.
+- Replaced the Light and Dark Mode icons with .SVGs.
+
+# Update (27.12.2026)
+- Prevent clearing or removing of files during extraction, which could lead to files being skipped or the wrong one to be processed;
+- Video preloads are now set to "none" to alleviate multiple file loading;
+- Usability improvements (keyboard activation in the "Choose video" area, and progress bar updated)
